@@ -208,4 +208,4 @@ and identity fields are union-merged.
 
 ## License
 
-No license is currently bundled. Decide and add one before public use.
+MIT. See [LICENSE](LICENSE).
