@@ -1,0 +1,23 @@
+{
+  "version": "seed.v0.1",
+  "purpose": "Hand-graded expectations for ranking sanity checks. Used by tests/test_pipeline.py to assert the ranker behaves consistently. NOT meta-training data.",
+  "expectations": [
+    {"id": "synthemol-rl-2026",          "expected_status": "core",            "expected_action_in": ["Build around", "Learn"]},
+    {"id": "biomedrag-eval-2026",        "expected_status": "core",            "expected_action_in": ["Build around", "Benchmark", "Learn"]},
+    {"id": "genomefm-v2-2026",           "expected_status_in": ["core", "watchlist"], "expected_action_in": ["Learn", "Track", "Benchmark"]},
+    {"id": "neuro-connectome-2026",      "expected_status_in": ["core", "watchlist"], "expected_action_in": ["Learn", "Track"]},
+    {"id": "clinpilot-rct-2026",         "expected_status_in": ["core", "watchlist"], "expected_action_in": ["Learn", "Track"]},
+    {"id": "open-biomed-llm-1.5",        "expected_status_in": ["core", "watchlist"], "expected_action_in": ["Benchmark", "Learn", "Track"]},
+    {"id": "wet-lab-robot-bench-2026",   "expected_status_in": ["core", "watchlist", "frontier_radar"], "expected_action_in": ["Learn", "Track", "Benchmark"]},
+    {"id": "ehr-trend-followup-2026",    "expected_status_in": ["core", "watchlist"], "expected_action_in": ["Learn", "Track", "Benchmark"]},
+    {"id": "hype-medical-foundation-2026","expected_status": "discarded",      "expected_action": "Ignore"},
+    {"id": "protein-design-toy-2026",    "expected_status": "discarded",      "expected_action": "Ignore"},
+    {"id": "consumer-llm-release-2026",  "expected_status": "discarded",      "expected_action": "Ignore"}
+  ],
+  "dedup_expectations": [
+    {
+      "should_merge": ["synthemol-rl-2026", "synthemol-rl-mirror-press"],
+      "reason": "shared DOI; press-release should fold into the paper"
+    }
+  ]
+}

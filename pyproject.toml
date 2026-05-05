@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "biomedical-ai-signal-brief"
+version = "0.1.0"
+description = "Phase A MVP that ranks biomedical-AI candidate items into a reviewable, structured markdown brief."
+readme = "README.md"
+requires-python = ">=3.10"
+keywords = [
+    "biomedical-ai",
+    "research-intelligence",
+    "ranking",
+    "editorial-brief",
+    "scientific-retrieval",
+]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Science/Research",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering",
+    "Topic :: Scientific/Engineering :: Information Analysis",
+    "Topic :: Text Processing :: Markup :: Markdown",
+]
+# Phase A v0.1 is intentionally stdlib-only; no runtime dependencies.
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/elukemarshall/biomedical-ai-signal-brief"
+Issues = "https://github.com/elukemarshall/biomedical-ai-signal-brief/issues"
+
+[project.scripts]
+signal-brief = "brief.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["brief*"]
+exclude = ["tests*", "fixtures*", "examples*", "docs*", "out*"]

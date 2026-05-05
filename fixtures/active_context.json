@@ -1,0 +1,36 @@
+{
+  "version": "active_context.v1.example",
+  "owner": "example-operator",
+  "current_curriculum_phase": "biomedical AI depth + retrieval/agent infrastructure",
+  "active_projects": [
+    "research-digest",
+    "ranking discipline upgrades",
+    "biomedical research agent track",
+    "evaluation infrastructure for biomedical QA"
+  ],
+  "active_priorities": [
+    "scientific retrieval",
+    "biomedical agents",
+    "evaluation",
+    "ranking",
+    "drug discovery AI",
+    "biomedical foundation models",
+    "model adaptation",
+    "workflow automation"
+  ],
+  "consulting_domains": [
+    "biotech software",
+    "drug discovery tooling",
+    "biomedical retrieval",
+    "clinical NLP",
+    "RAG"
+  ],
+  "deprioritized_topics": [
+    "general LLM hype",
+    "consumer AI assistants",
+    "pure NLP without biomedical link",
+    "crypto",
+    "social media analytics"
+  ],
+  "notes": "Example active_context for the Phase A v0.1 fixture set. Replace with the operator's real focus areas before live use."
+}
